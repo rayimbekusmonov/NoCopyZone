@@ -21,5 +21,5 @@ COPY --from=build /app/target/*.jar app.jar
 # application.yml dagi port bilan bir xil bo'lishi kerak
 EXPOSE 8080
 
-# Java optimizatsiyasi bilan ishga tushirish
-ENTRYPOINT ["java", "-Djava.security.egd=file:/dev/./urandom", "-jar", "app.jar"]
+# Java optimizatsiyasi bilan ishga tushirish (Render 512MB muhiti uchun SerialGC va RAM cheklovi)
+ENTRYPOINT ["java", "-XX:+UseSerialGC", "-Xss512k", "-XX:MaxRAMPercentage=75.0", "-Djava.security.egd=file:/dev/./urandom", "-jar", "app.jar"]

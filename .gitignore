@@ -1,33 +1,60 @@
-HELP.md
-target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+# ==========================================
+# ROOT MONOREPO .gitignore
+# ==========================================
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
+# ===== BACK-END (Maven / Spring Boot) =====
+back-end/target/
+back-end/.mvn/wrapper/maven-wrapper.jar
+back-end/.idea/
+back-end/*.iws
+back-end/*.iml
+back-end/*.ipr
+back-end/.classpath
+back-end/.project
+back-end/.settings/
+back-end/.springBeans
+back-end/.sts4-cache/
+back-end/HELP.md
 
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
+# ===== FRONT-END (Node / React) =====
+front-end/node_modules/
+front-end/.pnp
+front-end/.pnp.js
+front-end/coverage/
+front-end/build/
+front-end/.env.local
+front-end/.env.development.local
+front-end/.env.test.local
+front-end/.env.production.local
+front-end/npm-debug.log*
+front-end/yarn-debug.log*
+front-end/yarn-error.log*
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
+# ===== ENVIRONMENT / SECRETS =====
+.env
+.env.*
+!.env.example
 
-### VS Code ###
+# ===== OS FILES =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== EDITORS =====
 .vscode/
+*.suo
+*.user
+
+# ===== ROOT-LEVEL LEFTOVERS (eski back-end root'da qolgan) =====
+/target/
+/node_modules/
+/wrapper/
+/.idea/
+/.mvn/
+/src/
+/pom.xml
+/mvnw
+/mvnw.cmd
+/Dockerfile
+/docker-compose.yml
+/.gitattributes
