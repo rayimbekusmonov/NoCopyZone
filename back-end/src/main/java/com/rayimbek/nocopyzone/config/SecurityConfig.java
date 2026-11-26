@@ -110,6 +110,7 @@ public class SecurityConfig {
         config.setAllowedOriginPatterns(List.of(
                 "http://localhost:*",
                 "https://*.vercel.app",
+                "https://no-copy-zone-front-end.vercel.app",
                 "https://rayimbek.uz",
                 "https://www.rayimbek.uz"
         ));
